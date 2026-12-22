@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" width="100%" alt="Ganesh R, founder and CEO of NexusGrid Labs"/>
 
 <p>
-<a href="https://ganeshportfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5B7CFF?style=for-the-badge" alt="Portfolio"/></a>
+<a href="https://ganesh-dev-rho.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5B7CFF?style=for-the-badge" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/ganesh-r-01172a250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:ganeshr2004231@gmail.com"><img src="https://img.shields.io/badge/Email-FFB454?style=for-the-badge" alt="Email"/></a>
 <a href="https://discord.com/users/maxxyftw"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge" alt="Discord"/></a>
